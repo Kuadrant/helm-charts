@@ -57,7 +57,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.27.1
-    created: "2026-12-11T10:25:33.223580604Z"
+    created: "2026-12-11T10:29:18.635222289Z"
     description: Kubernetes operator for managing Authorino instances, a K8s-native
       AuthN/AuthZ service to protect your APIs.
     digest: b7480f3a0f827267d8c663186cc3828048a96191242b1ce13c1338a237f37f82
@@ -144,7 +144,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.27.0
-    created: "2026-12-11T10:25:33.222766936Z"
+    created: "2026-12-11T10:29:18.634714599Z"
     description: Kubernetes operator for managing Authorino instances, a K8s-native
       AuthN/AuthZ service to protect your APIs.
     digest: 605f1d107cde689b3c4f28453791ce8deffa1230585f68902b7f57d947f57ed3
@@ -231,7 +231,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.26.0
-    created: "2026-12-11T10:25:33.222219501Z"
+    created: "2026-12-11T10:29:18.634218096Z"
     description: Kubernetes operator for managing Authorino instances, a K8s-native
       AuthN/AuthZ service to protect your APIs.
     digest: 82715600bd443b50e81d5822a37ad329957f53c29b2978f4b9ba1ecddf2fa7cc
@@ -318,7 +318,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.25.5
-    created: "2026-12-11T10:25:33.221773678Z"
+    created: "2026-12-11T10:29:18.633737027Z"
     description: Kubernetes operator for managing Authorino instances, a K8s-native
       AuthN/AuthZ service to protect your APIs.
     digest: 48f021a7e87e56f5119a5166eb66abeb9396f793bdd5d34d3bf915c5ed9f3878
@@ -405,7 +405,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.25.4
-    created: "2026-12-11T10:25:33.221127514Z"
+    created: "2026-12-11T10:29:18.632401876Z"
     description: Kubernetes operator for managing Authorino instances, a K8s-native
       AuthN/AuthZ service to protect your APIs.
     digest: 8ea9a5ee8a29a880f500277c086c1268101094f65e40a19bfee237bf5cec0956
@@ -492,7 +492,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.25.3
-    created: "2026-12-11T10:25:33.220494549Z"
+    created: "2026-12-11T10:29:18.631791871Z"
     description: Kubernetes operator for managing Authorino instances, a K8s-native
       AuthN/AuthZ service to protect your APIs.
     digest: 149012bdc74572ea8172ee506feeac124f2edf07bdf4003e176d75614a5b2183
@@ -579,7 +579,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.25.2
-    created: "2026-12-11T10:25:33.219461632Z"
+    created: "2026-12-11T10:29:18.631143448Z"
     description: Kubernetes operator for managing Authorino instances, a K8s-native
       AuthN/AuthZ service to protect your APIs.
     digest: e6f9fc7ddd640d791f15dd93493a67e5858ce973a482ed609c54b1fb398503e6
@@ -666,7 +666,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.25.1
-    created: "2026-12-11T10:25:33.218873815Z"
+    created: "2026-12-11T10:29:18.629938541Z"
     description: Kubernetes operator for managing Authorino instances, a K8s-native
       AuthN/AuthZ service to protect your APIs.
     digest: b3753e94828d2404c43176f4407d4127f74d251b2814b986df598c58cdff9e3b
@@ -753,7 +753,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.25.0
-    created: "2026-12-11T10:25:33.218275633Z"
+    created: "2026-12-11T10:29:18.629214693Z"
     description: Kubernetes operator for managing Authorino instances, a K8s-native
       AuthN/AuthZ service to protect your APIs.
     digest: cdffaff8884272439bb8364fd822a0dfb5c5a6e9ec9f0aceb84b435cb7b6cd34
@@ -840,7 +840,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.24.1
-    created: "2026-12-11T10:25:33.217661877Z"
+    created: "2026-12-11T10:29:18.62859988Z"
     description: Kubernetes operator for managing Authorino instances, a K8s-native
       AuthN/AuthZ service to protect your APIs.
     digest: 5350c32845e1edecd01332df6b9cff3970502a96e125da8aa39ccad4cd06d90f
@@ -927,7 +927,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.24.0
-    created: "2026-12-11T10:25:33.216573956Z"
+    created: "2026-12-11T10:29:18.627962394Z"
     description: Kubernetes operator for managing Authorino instances, a K8s-native
       AuthN/AuthZ service to protect your APIs.
     digest: 534015583d348552639d630126c7fadf6149f6aa535f371f92ea0ca818b68ebf
@@ -1014,7 +1014,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.23.5
-    created: "2026-12-11T10:25:33.215935934Z"
+    created: "2026-12-11T10:29:18.62647744Z"
     description: Kubernetes operator for managing Authorino instances, a K8s-native
       AuthN/AuthZ service to protect your APIs.
     digest: 83992bc07ee3bd2dc6c6a6e2c971c38274d14415013077594ce3a335eca0f272
@@ -1101,7 +1101,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.23.4
-    created: "2026-12-11T10:25:33.21532315Z"
+    created: "2026-12-11T10:29:18.625865402Z"
     description: Kubernetes operator for managing Authorino instances, a K8s-native
       AuthN/AuthZ service to protect your APIs.
     digest: a3302fbb0da6f39946b80b9deecf9d7f1899d566bf59ef53891b39403be46fc9
@@ -1188,7 +1188,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.23.3
-    created: "2026-12-11T10:25:33.214716895Z"
+    created: "2026-12-11T10:29:18.625238291Z"
     description: Kubernetes operator for managing Authorino instances, a K8s-native
       AuthN/AuthZ service to protect your APIs.
     digest: ae1de82880b05a134206cc306338dbade020e29e367ccbc796b3f65ba4a8055c
@@ -1275,7 +1275,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.23.2
-    created: "2026-12-11T10:25:33.213720742Z"
+    created: "2026-12-11T10:29:18.624101142Z"
     description: Kubernetes operator for managing Authorino instances, a K8s-native
       AuthN/AuthZ service to protect your APIs.
     digest: 7cf28152c343bbb64be2ee3fe5972755ce1e163eedfc910c3d8051ca8ea15939
@@ -1362,7 +1362,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.23.1
-    created: "2026-12-11T10:25:33.213052444Z"
+    created: "2026-12-11T10:29:18.623495634Z"
     description: Kubernetes operator for managing Authorino instances, a K8s-native
       AuthN/AuthZ service to protect your APIs.
     digest: 98bf0afc23455b9ac232f2d74e47286edf75a863d01b535ebc440560dd21ca92
@@ -1449,7 +1449,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.23.0
-    created: "2026-12-11T10:25:33.212465128Z"
+    created: "2026-12-11T10:29:18.622883245Z"
     description: Kubernetes operator for managing Authorino instances, a K8s-native
       AuthN/AuthZ service to protect your APIs.
     digest: c09dfac9d56c1b5d2d7d39952bc0e79a9315bdfb2160adfdb2c7e256d175ea36
@@ -1536,7 +1536,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.22.0
-    created: "2026-12-11T10:25:33.211487304Z"
+    created: "2026-12-11T10:29:18.622187079Z"
     description: Kubernetes operator for managing Authorino instances, a K8s-native
       AuthN/AuthZ service to protect your APIs.
     digest: 053ae73b3de84168b6c9bbb0fcb74c49a8a3ba1382027e0a456a9798bfd5404b
@@ -1623,7 +1623,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.21.0
-    created: "2026-12-11T10:25:33.210829592Z"
+    created: "2026-12-11T10:29:18.620949937Z"
     description: Kubernetes operator for managing Authorino instances, a K8s-native
       AuthN/AuthZ service to protect your APIs.
     digest: bdec0f4a9c14cb82a7dcc3c1ae9e065f6cca5853f1a04de5bc75468ea08c37ea
@@ -1710,7 +1710,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.19.0
-    created: "2026-12-11T10:25:33.210222416Z"
+    created: "2026-12-11T10:29:18.620276636Z"
     description: Kubernetes operator for managing Authorino instances, a K8s-native
       AuthN/AuthZ service to protect your APIs.
     digest: 1b69ce1291c519522537da489320a6559767c306c72b1a7fd34eef4788c0fda3
@@ -1797,7 +1797,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.18.0
-    created: "2026-12-11T10:25:33.209581981Z"
+    created: "2026-12-11T10:29:18.619667933Z"
     description: Kubernetes operator for managing Authorino instances, a K8s-native
       AuthN/AuthZ service to protect your APIs.
     digest: c84d788ba8f06462539a9a04f0d7a6f5012c98f2723ea44ffd19d9303dc67a17
@@ -1881,7 +1881,7 @@ entries:
       artifacthub.io/operatorCapabilities: Basic Install
     apiVersion: v2
     appVersion: 0.16.0
-    created: "2026-12-11T10:25:33.208270512Z"
+    created: "2026-12-11T10:29:18.619035724Z"
     description: Kubernetes operator for managing Authorino instances, a K8s-native
       AuthN/AuthZ service to protect your APIs.
     digest: 6b780ee027cbc69ca1463c759594d4ff662177c9e655febaae8ffc157b8b9a3d
@@ -1965,7 +1965,7 @@ entries:
       artifacthub.io/operatorCapabilities: Basic Install
     apiVersion: v2
     appVersion: 0.15.1
-    created: "2026-12-11T10:25:33.207530065Z"
+    created: "2026-12-11T10:29:18.61770084Z"
     description: Kubernetes operator for managing Authorino instances, a K8s-native
       AuthN/AuthZ service to protect your APIs.
     digest: 5ec403435ba2e3a28fbbc4f47b1cc30f3e5ac4f784a16fef66fb8c80eabc40d2
@@ -2048,7 +2048,7 @@ entries:
       artifacthub.io/operator: "true"
       artifacthub.io/operatorCapabilities: Basic Install
     apiVersion: v2
-    created: "2026-12-11T10:25:33.20695685Z"
+    created: "2026-12-11T10:29:18.61708746Z"
     description: Kubernetes operator for managing Authorino instances, a K8s-native
       AuthN/AuthZ service to protect your APIs.
     digest: 936d3f59f25786383ff9385e88c732fb3f91756f73c7c1e6261fad04c92ae4d8
@@ -2080,7 +2080,7 @@ entries:
     - https://github.com/Kuadrant/helm-charts/raw/refs/heads/main/charts/authorino-operator-0.14.0.tgz
     version: 0.14.0
   - apiVersion: v2
-    created: "2026-12-11T10:25:33.205879046Z"
+    created: "2026-12-11T10:29:18.616488942Z"
     description: Kubernetes operator for managing Authorino instances, a K8s-native
       AuthN/AuthZ service to protect your APIs.
     digest: 373773beafde44f780cff3cfab4f4f5b8278671bcd54b72efa320681de23a15c
@@ -2112,7 +2112,7 @@ entries:
     - https://github.com/Kuadrant/helm-charts/raw/refs/heads/main/charts/authorino-operator-0.13.1.tgz
     version: 0.13.1
   - apiVersion: v2
-    created: "2026-12-11T10:25:33.205078448Z"
+    created: "2026-12-11T10:29:18.615779746Z"
     description: Kubernetes operator for managing Authorino instances, a K8s-native
       AuthN/AuthZ service to protect your APIs.
     digest: 0e293e85604ba0b69030b2d033ceb0448461cdc0b12a44a9b8422c1375b76f20
@@ -2144,7 +2144,7 @@ entries:
     - https://github.com/Kuadrant/helm-charts/raw/refs/heads/main/charts/authorino-operator-0.13.0.tgz
     version: 0.13.0
   - apiVersion: v2
-    created: "2026-12-11T10:25:33.204332653Z"
+    created: "2026-12-11T10:29:18.61446416Z"
     description: Kubernetes operator for managing Authorino instances, a K8s-native
       AuthN/AuthZ service to protect your APIs.
     digest: f8f8bcc376cd727014c7bac0a0a36d6fd76304c54bae31adcdf226f6dce7c7be
@@ -2176,7 +2176,7 @@ entries:
     - https://github.com/Kuadrant/helm-charts/raw/refs/heads/main/charts/authorino-operator-0.12.0.tgz
     version: 0.12.0
   - apiVersion: v2
-    created: "2026-12-11T10:25:33.203656353Z"
+    created: "2026-12-11T10:29:18.613578156Z"
     description: Kubernetes operator for managing Authorino instances, a K8s-native
       AuthN/AuthZ service to protect your APIs.
     digest: b059e4204b5d291c6e847240c7929c9a43b1523f5e48ef3b874202b38d1e5c61
@@ -2270,7 +2270,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.18.1
-    created: "2026-12-11T10:25:33.228478001Z"
+    created: "2026-12-11T10:29:18.640706332Z"
     description: Kubernetes operator responsible for reconciling DNS Record custom
       resources.
     digest: 744eec3ad851fad4b831b1c73902d1250b4e39c0d84ae59c938a34d8d1ba76e0
@@ -2359,7 +2359,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.18.0
-    created: "2026-12-11T10:25:33.228247654Z"
+    created: "2026-12-11T10:29:18.640081835Z"
     description: Kubernetes operator responsible for reconciling DNS Record custom
       resources.
     digest: 35a5606c34f0e09fbded89fd29f347c12f277db416e3432bd0c01c08de550fe8
@@ -2448,7 +2448,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.17.4
-    created: "2026-12-11T10:25:33.228024968Z"
+    created: "2026-12-11T10:29:18.639861711Z"
     description: Kubernetes operator responsible for reconciling DNS Record custom
       resources.
     digest: 9d5e0b8021543ef273a7060001e2a39ccb978789bb6efa0b14be4ae50d62bf13
@@ -2537,7 +2537,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.17.3
-    created: "2026-12-11T10:25:33.227801291Z"
+    created: "2026-12-11T10:29:18.639632744Z"
     description: Kubernetes operator responsible for reconciling DNS Record custom
       resources.
     digest: 56c9422a960320d094559c65537bbbf250bafa2ce6770698301d7ad74ef84155
@@ -2626,7 +2626,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.17.2
-    created: "2026-12-11T10:25:33.227563642Z"
+    created: "2026-12-11T10:29:18.639391077Z"
     description: Kubernetes operator responsible for reconciling DNS Record custom
       resources.
     digest: e34f53f1d860aa2b2354a6c405684c49a398c116e363261279467ad8d8988903
@@ -2715,7 +2715,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.17.1
-    created: "2026-12-11T10:25:33.227342649Z"
+    created: "2026-12-11T10:29:18.63916214Z"
     description: Kubernetes operator responsible for reconciling DNS Record custom
       resources.
     digest: ba0cbae2a3f10804814de1090254b60a04d0ba8c3d5e37ac8f5faf76ebf9dbd6
@@ -2804,7 +2804,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.17.0
-    created: "2026-12-11T10:25:33.227118641Z"
+    created: "2026-12-11T10:29:18.638931009Z"
     description: Kubernetes operator responsible for reconciling DNS Record custom
       resources.
     digest: b684681106f15bab7ac4cb2e343a9ded8343fbb2f8e3018f58e7a400faa25b12
@@ -2893,7 +2893,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.16.4
-    created: "2026-12-11T10:25:33.226711927Z"
+    created: "2026-12-11T10:29:18.638705287Z"
     description: Kubernetes operator responsible for reconciling DNS Record custom
       resources.
     digest: a8ad645905ebaf29c7b24e58fc9b6407e6346485b36dced9bc94d58178528d60
@@ -2982,7 +2982,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.16.3
-    created: "2026-12-11T10:25:33.226134856Z"
+    created: "2026-12-11T10:29:18.638474567Z"
     description: Kubernetes operator responsible for reconciling DNS Record custom
       resources.
     digest: 155f9148a755a321df4e8a78d5ff838c27f0e9557764bdafa0c345329457b81a
@@ -3071,7 +3071,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.16.2
-    created: "2026-12-11T10:25:33.225891659Z"
+    created: "2026-12-11T10:29:18.638225339Z"
     description: Kubernetes operator responsible for reconciling DNS Record custom
       resources.
     digest: 8ec8a81b7c2f32e7b729c44900f7d0d70f8b2a1134a742cf9cbe0ee66f637c57
@@ -3160,7 +3160,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.16.0
-    created: "2026-12-11T10:25:33.225657376Z"
+    created: "2026-12-11T10:29:18.637993107Z"
     description: Kubernetes operator responsible for reconciling DNS Record custom
       resources.
     digest: 50f3dfa28ad614ea028dd1f4680e8acab66e5e275112a30751d9213daf6eb12b
@@ -3249,7 +3249,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.15.0
-    created: "2026-12-11T10:25:33.22544128Z"
+    created: "2026-12-11T10:29:18.637755456Z"
     description: Kubernetes operator responsible for reconciling DNS Record custom
       resources.
     digest: 0b24c663fbf492b93eedd217e2c0b6e325355ed1081880d80c25539281033858
@@ -3338,7 +3338,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.14.0
-    created: "2026-12-11T10:25:33.225204874Z"
+    created: "2026-12-11T10:29:18.637481781Z"
     description: Kubernetes operator responsible for reconciling DNS Record custom
       resources.
     digest: eee4796d93ec4ef167fc40db72fd8bb96b822334fdb24e9467e219de34854a00
@@ -3427,7 +3427,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.13.0
-    created: "2026-12-11T10:25:33.224961777Z"
+    created: "2026-12-11T10:29:18.636942358Z"
     description: Kubernetes operator responsible for reconciling DNS Record custom
       resources.
     digest: 9833ebff209215eb96545e19a86a770bfe065dc64d73c5cc76af5e2054a87ee4
@@ -3516,7 +3516,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.13.0-alpha1
-    created: "2026-12-11T10:25:33.224722436Z"
+    created: "2026-12-11T10:29:18.636422239Z"
     description: Kubernetes operator responsible for reconciling DNS Record custom
       resources.
     digest: 18e47c2da9410c275814a8eae7b76fc7dda7ff0ad0a21e5d94718770233e6b59
@@ -3602,7 +3602,7 @@ entries:
       artifacthub.io/operatorCapabilities: Basic Install
     apiVersion: v2
     appVersion: 0.12.0
-    created: "2026-12-11T10:25:33.224475904Z"
+    created: "2026-12-11T10:29:18.636156817Z"
     description: Kubernetes operator responsible for reconciling DNS Record custom
       resources.
     digest: 84b3e33d30c117488521f45ba62beca64a88b316f00c63998476c6ebfc951afc
@@ -3688,7 +3688,7 @@ entries:
       artifacthub.io/operatorCapabilities: Basic Install
     apiVersion: v2
     appVersion: 0.11.0
-    created: "2026-12-11T10:25:33.224264565Z"
+    created: "2026-12-11T10:29:18.635928531Z"
     description: Kubernetes operator responsible for reconciling DNS Record custom
       resources.
     digest: 9efd528999312846de78d25717122ba5078a3d970157f6758be252037cd1f974
@@ -3774,7 +3774,7 @@ entries:
       artifacthub.io/operatorCapabilities: Basic Install
     apiVersion: v2
     appVersion: 0.10.1
-    created: "2026-12-11T10:25:33.224047558Z"
+    created: "2026-12-11T10:29:18.635697851Z"
     description: Kubernetes operator responsible for reconciling DNS Record custom
       resources.
     digest: cb26b9be6f62c738ffb2c8573e7be82c804b8789dd9cf886be0f0f4221c24dfb
@@ -3860,7 +3860,7 @@ entries:
       artifacthub.io/operatorCapabilities: Basic Install
     apiVersion: v2
     appVersion: 0.10.0
-    created: "2026-12-11T10:25:33.223826394Z"
+    created: "2026-12-11T10:29:18.635460551Z"
     description: Kubernetes operator responsible for reconciling DNS Record custom
       resources.
     digest: 24176740ee4c78140137e8e123f387b7f5bbd3a49dcbb9535822d12595798370
@@ -3945,7 +3945,7 @@ entries:
       artifacthub.io/operator: "true"
       artifacthub.io/operatorCapabilities: Basic Install
     apiVersion: v2
-    created: "2026-12-11T10:25:33.230133509Z"
+    created: "2026-12-11T10:29:18.642374512Z"
     description: Kubernetes operator responsible for reconciling DNS Record custom
       resources.
     digest: 17f1e903a0dd6f12d520ca6ebe58ebf04ae7de39104fbfab89532480071ea344
@@ -4030,7 +4030,7 @@ entries:
       artifacthub.io/operator: "true"
       artifacthub.io/operatorCapabilities: Basic Install
     apiVersion: v2
-    created: "2026-12-11T10:25:33.229585051Z"
+    created: "2026-12-11T10:29:18.642157402Z"
     description: Kubernetes operator responsible for reconciling DNS Record custom
       resources.
     digest: 911752b9b3f0cd1b0963e1926160f4c4d11b4bb433776685626b74b01282f4ac
@@ -4058,7 +4058,7 @@ entries:
     - https://github.com/Kuadrant/helm-charts/raw/refs/heads/main/charts/dns-operator-0.8.0.tgz
     version: 0.8.0
   - apiVersion: v2
-    created: "2026-12-11T10:25:33.229373582Z"
+    created: "2026-12-11T10:29:18.641930969Z"
     description: Kubernetes operator responsible for reconciling DNS Record custom
       resources.
     digest: 8243ee7766625e9b5fcd72957ce0fce6830ed8b15289a12125ed7e88c12da6eb
@@ -4086,7 +4086,7 @@ entries:
     - https://github.com/Kuadrant/helm-charts/raw/refs/heads/main/charts/dns-operator-0.7.0.tgz
     version: 0.7.0
   - apiVersion: v2
-    created: "2026-12-11T10:25:33.229200141Z"
+    created: "2026-12-11T10:29:18.64174737Z"
     description: Kubernetes operator responsible for reconciling DNS Record custom
       resources.
     digest: 7db176fca08eacbb7fca90d55973aebc5c2877e08213e79563e3a66cb5fdedbf
@@ -4114,7 +4114,7 @@ entries:
     - https://github.com/Kuadrant/helm-charts/raw/refs/heads/main/charts/dns-operator-0.6.0.tgz
     version: 0.6.0
   - apiVersion: v2
-    created: "2026-12-11T10:25:33.229039178Z"
+    created: "2026-12-11T10:29:18.641576271Z"
     description: Kubernetes operator responsible for reconciling DNS Record custom
       resources.
     digest: 907c1c23697a87de7fcf6351103e919fa03afdecdf9f9b2637068018d70ce359
@@ -4142,7 +4142,7 @@ entries:
     - https://github.com/Kuadrant/helm-charts/raw/refs/heads/main/charts/dns-operator-0.5.0.tgz
     version: 0.5.0
   - apiVersion: v2
-    created: "2026-12-11T10:25:33.228859397Z"
+    created: "2026-12-11T10:29:18.64137783Z"
     description: Kubernetes operator responsible for reconciling DNS Record and Managed
       Zone custom resources.
     digest: 6ecf00957054c592ed615f9c27b18c673a9424b8a02559fa20bf7f0330ad2d17
@@ -4171,7 +4171,7 @@ entries:
     - https://github.com/Kuadrant/helm-charts/raw/refs/heads/main/charts/dns-operator-0.4.1.tgz
     version: 0.4.1
   - apiVersion: v2
-    created: "2026-12-11T10:25:33.228659235Z"
+    created: "2026-12-11T10:29:18.641165658Z"
     description: Kubernetes operator responsible for reconciling DNS Record and Managed
       Zone custom resources.
     digest: d023c455bbf45d5ea341880696cc7395c4536f7ae2436ee52a0a6dbd6b8e5562
@@ -4334,7 +4334,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 1.6.1
-    created: "2026-12-11T10:25:33.335503876Z"
+    created: "2026-12-11T10:29:18.754871232Z"
     description: The Operator to install and manage the lifecycle of the Kuadrant
       components deployments.
     digest: 0aa6bfab77f353bba8884bda72238dff68c080bec22f209165ba367241381d22
@@ -4507,7 +4507,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 1.6.1-rc4
-    created: "2026-12-11T10:25:33.333532754Z"
+    created: "2026-12-11T10:29:18.752521448Z"
     description: The Operator to install and manage the lifecycle of the Kuadrant
       components deployments.
     digest: b3fb7249772f34216c7f89a4119d95b31bc1db3144aac4a7099cd820edaa31ba
@@ -4680,7 +4680,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 1.6.1-rc3
-    created: "2026-12-11T10:25:33.331917838Z"
+    created: "2026-12-11T10:29:18.750921492Z"
     description: The Operator to install and manage the lifecycle of the Kuadrant
       components deployments.
     digest: bd387038d5ece09e9a7810a36d90acf3026055bcbb0a77c336a0d390e4c98339
@@ -4853,7 +4853,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 1.6.1-rc2
-    created: "2026-12-11T10:25:33.32929445Z"
+    created: "2026-12-11T10:29:18.748724115Z"
     description: The Operator to install and manage the lifecycle of the Kuadrant
       components deployments.
     digest: 48942826f0f4d97d028c22384367ba3fa0f4893476e39382aece5a1b6c0b8520
@@ -5026,7 +5026,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 1.6.1-rc1
-    created: "2026-12-11T10:25:33.327660956Z"
+    created: "2026-12-11T10:29:18.747092601Z"
     description: The Operator to install and manage the lifecycle of the Kuadrant
       components deployments.
     digest: 56e2a5b53812bf3337e8a00449e0f54279ccc3f24935663233880343371fa219
@@ -5199,7 +5199,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 1.6.0
-    created: "2026-12-11T10:25:33.325068446Z"
+    created: "2026-12-11T10:29:18.745143549Z"
     description: The Operator to install and manage the lifecycle of the Kuadrant
       components deployments.
     digest: 5db2e7a95c30d9751b29bc8e0993f2b17a6ebf7a0c1ef2753417cae4fb041560
@@ -5372,7 +5372,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 1.6.0-rc7
-    created: "2026-12-11T10:25:33.322706724Z"
+    created: "2026-12-11T10:29:18.743624034Z"
     description: The Operator to install and manage the lifecycle of the Kuadrant
       components deployments.
     digest: 3d2294ac602628cdb2f1df8cebf64546d651c888fecfe8d1710f12f83a7dd9b9
@@ -5545,7 +5545,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 1.6.0-rc6
-    created: "2026-12-11T10:25:33.321193552Z"
+    created: "2026-12-11T10:29:18.741492257Z"
     description: The Operator to install and manage the lifecycle of the Kuadrant
       components deployments.
     digest: 29b3ae4a9b8129e24961ebfbaa43fa422168a4559cd8ba9767744731d9d1f8dc
@@ -5718,7 +5718,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 1.6.0-rc5
-    created: "2026-12-11T10:25:33.31938888Z"
+    created: "2026-12-11T10:29:18.739922205Z"
     description: The Operator to install and manage the lifecycle of the Kuadrant
       components deployments.
     digest: 39b89ec5c02f045940214ca418609dab6b91c48b473ecb903dab7a997bb76375
@@ -5891,7 +5891,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 1.6.0-rc4
-    created: "2026-12-11T10:25:33.317647204Z"
+    created: "2026-12-11T10:29:18.737753636Z"
     description: The Operator to install and manage the lifecycle of the Kuadrant
       components deployments.
     digest: fa74443217e13522e52f2ea8dcad77834c94421f3fd17d014ddba45fb98c42f1
@@ -6064,7 +6064,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 1.6.0-rc2
-    created: "2026-12-11T10:25:33.316114291Z"
+    created: "2026-12-11T10:29:18.736220912Z"
     description: The Operator to install and manage the lifecycle of the Kuadrant
       components deployments.
     digest: 533c0ed1895863680c1f1a6b2de901395fe4aa17340becd037845864e453ecd4
@@ -6237,7 +6237,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 1.6.0-rc1
-    created: "2026-12-11T10:25:33.314213535Z"
+    created: "2026-12-11T10:29:18.734261584Z"
     description: The Operator to install and manage the lifecycle of the Kuadrant
       components deployments.
     digest: af315a20400fe7dcd0cf2626edacd0ec91ad5ebc8ab35ff61acb2576820a31c8
@@ -6409,8 +6409,191 @@ entries:
         fingerprint: 8A2150B44E1994E1E91ED9E5E19171BE516B79C7
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
+    appVersion: 1.5.5
+    created: "2026-12-11T10:29:18.732694217Z"
+    dependencies:
+    - name: authorino-operator
+      repository: https://kuadrant.io/helm-charts/
+      version: 0.25.5
+    - name: limitador-operator
+      repository: https://kuadrant.io/helm-charts/
+      version: 0.18.5
+    - name: dns-operator
+      repository: https://kuadrant.io/helm-charts/
+      version: 0.17.4
+    description: The Operator to install and manage the lifecycle of the Kuadrant
+      components deployments.
+    digest: a144ccabf3b8564a87b0806348aef31a951216cde9315ed581e30c6bb2b9d8bf
+    home: https://kuadrant.io
+    icon: https://raw.githubusercontent.com/Kuadrant/kuadrant.github.io/main/static/img/apple-touch-icon.png
+    keywords:
+    - kuadrant
+    - authorino
+    - authn
+    - authz
+    - authorization
+    - authentication
+    - service protection
+    - limitador
+    - rate limiting
+    - dns
+    - kubernetes
+    kubeVersion: '>=1.19.0-0'
+    maintainers:
+    - email: acatterm@redhat.com
+      name: Adam Cattermole
+    - email: didier@redhat.com
+      name: Didier Di Cesare
+    - email: eastizle@redhat.com
+      name: Eguzki Astiz Lezaun
+    - email: mcassola@redhat.com
+      name: Guilherme Cassolato
+    - email: jfitzpat@redhat.com
+      name: Jim Fitzpatrick
+    - email: chfan@redhat.com
+      name: Kevin Chi Fan
+    name: kuadrant-operator
+    sources:
+    - https://github.com/Kuadrant/kuadrant-operator/
+    type: application
+    urls:
+    - https://github.com/Kuadrant/helm-charts/raw/refs/heads/main/charts/kuadrant-operator-1.5.5.tgz
+    version: 1.5.5
+  - annotations:
+      artifacthub.io/category: networking
+      artifacthub.io/crds: |
+        - kind: Kuadrant
+          version: v1beta1
+          name: kuadrants.kuadrant.io
+          displayName: Kuadrant
+          description: Kuadrant configures installations of Kuadrant Service Protection components.
+        - kind: AuthPolicy
+          version: v1
+          name: authpolicies.kuadrant.io
+          displayName: AuthPolicy
+          description: AuthPolicy enables authentication and authorization for service workloads in a Gateway API network.
+        - kind: RateLimitPolicy
+          version: v1
+          name: ratelimitpolicies.kuadrant.io
+          displayName: RateLimitPolicy
+          description: RateLimitPolicy enables rate limiting for service workloads in a Gateway API network.
+        - kind: DNSPolicy
+          version: v1
+          name: dnspolicies.kuadrant.io
+          displayName: DNSPolicy
+          description: DNSPolicy is the Schema for the dnspolicies API.
+        - kind: TLSPolicy
+          version: v1
+          name: tlspolicies.kuadrant.io
+          displayName: TLSPolicy
+          description: TLSPolicy is the Schema for the tlspolicies API.
+        - kind: APIProduct
+          version: v1alpha1
+          name: apiproducts.devportal.kuadrant.io
+          displayName: APIProduct
+          description: APIProduct represents an API offering in a developer portal with rate limiting plans.
+        - kind: APIKey
+          version: v1alpha1
+          name: apikeys.devportal.kuadrant.io
+          displayName: APIKey
+          description: APIKey represents an API key for accessing developer portal APIs.
+      artifacthub.io/crdsExamples: |
+        - apiVersion: kuadrant.io/v1beta1
+          kind: Kuadrant
+          metadata:
+            name: kuadrant-sample
+          spec: {}
+        - apiVersion: kuadrant.io/v1
+          kind: AuthPolicy
+          metadata:
+            name: toystore
+          spec:
+            targetRef:
+              group: gateway.networking.k8s.io
+              kind: HTTPRoute
+              name: toystore
+            rules:
+              authentication:
+                "apikey":
+                  apiKey:
+                    selector: {}
+                credentials:
+                  authorizationHeader:
+                    prefix: APIKEY
+        - apiVersion: kuadrant.io/v1
+          kind: RateLimitPolicy
+          metadata:
+            name: toystore
+          spec:
+            targetRef:
+              group: gateway.networking.k8s.io
+              kind: HTTPRoute
+              name: toystore
+            limits:
+              toys:
+                rates:
+                  - limit: 50
+                    window: 1m
+        - apiVersion: kuadrant.io/v1
+          kind: DNSPolicy
+          metadata:
+            name: dnspolicy-sample
+          spec:
+            targetRef:
+              name: example-gateway
+              group: gateway.networking.k8s.io
+              kind: Gateway
+            healthCheck:
+              endpoint: /
+              protocol: HTTP
+        - apiVersion: kuadrant.io/v1
+          kind: TLSPolicy
+          metadata:
+            name: tlspolicy-sample
+          spec:
+            targetRef:
+              name: example-gateway
+              group: gateway.networking.k8s.io
+              kind: Gateway
+            issuerRef:
+              group: cert-manager.io
+              kind: ClusterIssuer
+              name: self-signed-ca
+        - apiVersion: devportal.kuadrant.io/v1alpha1
+          kind: APIProduct
+          metadata:
+            name: petstore-api
+            namespace: petstore
+          spec:
+            displayName: Petstore API
+            description: RESTful API for managing pet store inventory
+            targetRef:
+              group: gateway.networking.k8s.io
+              kind: HTTPRoute
+              name: petstore
+            publishStatus: Published
+        - apiVersion: devportal.kuadrant.io/v1alpha1
+          kind: APIKey
+          metadata:
+            name: petstore-access
+            namespace: petstore
+          spec:
+            apiProductRef:
+              name: petstore-api
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Kuadrant
+          url: https://kuadrant.io
+        - name: Github
+          url: https://github.com/Kuadrant/kuadrant-operator
+      artifacthub.io/operator: "true"
+      artifacthub.io/operatorCapabilities: Basic Install
+      artifacthub.io/signKey: |
+        fingerprint: 8A2150B44E1994E1E91ED9E5E19171BE516B79C7
+        url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
+    apiVersion: v2
     appVersion: 1.5.4
-    created: "2026-12-11T10:25:33.312655154Z"
+    created: "2026-12-11T10:29:18.729303755Z"
     dependencies:
     - name: authorino-operator
       repository: https://kuadrant.io/helm-charts/
@@ -6593,7 +6776,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 1.5.4-rc1
-    created: "2026-12-11T10:25:33.309805877Z"
+    created: "2026-12-11T10:29:18.726871617Z"
     dependencies:
     - name: authorino-operator
       repository: https://kuadrant.io/helm-charts/
@@ -6776,7 +6959,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 1.5.3
-    created: "2026-12-11T10:25:33.307313047Z"
+    created: "2026-12-11T10:29:18.72388119Z"
     dependencies:
     - name: authorino-operator
       repository: https://kuadrant.io/helm-charts/
@@ -6959,7 +7142,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 1.5.2
-    created: "2026-12-11T10:25:33.304432512Z"
+    created: "2026-12-11T10:29:18.72069614Z"
     dependencies:
     - name: authorino-operator
       repository: https://kuadrant.io/helm-charts/
@@ -7142,7 +7325,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 1.5.2-rc1
-    created: "2026-12-11T10:25:33.301298415Z"
+    created: "2026-12-11T10:29:18.717127789Z"
     dependencies:
     - name: authorino-operator
       repository: https://kuadrant.io/helm-charts/
@@ -7325,7 +7508,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 1.5.1
-    created: "2026-12-11T10:25:33.298764033Z"
+    created: "2026-12-11T10:29:18.714069931Z"
     dependencies:
     - name: authorino-operator
       repository: https://kuadrant.io/helm-charts/
@@ -7508,7 +7691,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 1.5.0
-    created: "2026-12-11T10:25:33.295949516Z"
+    created: "2026-12-11T10:29:18.711488135Z"
     dependencies:
     - name: authorino-operator
       repository: https://kuadrant.io/helm-charts/
@@ -7691,7 +7874,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 1.5.0-rc3
-    created: "2026-12-11T10:25:33.292562278Z"
+    created: "2026-12-11T10:29:18.708522993Z"
     dependencies:
     - name: authorino-operator
       repository: https://kuadrant.io/helm-charts/
@@ -7874,7 +8057,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 1.4.7
-    created: "2026-12-11T10:25:33.29016337Z"
+    created: "2026-12-11T10:29:18.705634217Z"
     dependencies:
     - name: authorino-operator
       repository: https://kuadrant.io/helm-charts/
@@ -8057,7 +8240,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 1.4.7-rc1
-    created: "2026-12-11T10:25:33.287207492Z"
+    created: "2026-12-11T10:29:18.703061605Z"
     dependencies:
     - name: authorino-operator
       repository: https://kuadrant.io/helm-charts/
@@ -8240,7 +8423,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 1.4.3
-    created: "2026-12-11T10:25:33.284315699Z"
+    created: "2026-12-11T10:29:18.700136819Z"
     dependencies:
     - name: authorino-operator
       repository: https://kuadrant.io/helm-charts/
@@ -8423,7 +8606,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 1.4.2
-    created: "2026-12-11T10:25:33.280557381Z"
+    created: "2026-12-11T10:29:18.697405226Z"
     dependencies:
     - name: authorino-operator
       repository: https://kuadrant.io/helm-charts/
@@ -8606,7 +8789,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 1.4.1
-    created: "2026-12-11T10:25:33.277842246Z"
+    created: "2026-12-11T10:29:18.694963352Z"
     dependencies:
     - name: authorino-operator
       repository: https://kuadrant.io/helm-charts/
@@ -8789,7 +8972,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 1.4.0
-    created: "2026-12-11T10:25:33.275581937Z"
+    created: "2026-12-11T10:29:18.692155544Z"
     dependencies:
     - name: authorino-operator
       repository: https://kuadrant.io/helm-charts/
@@ -8941,7 +9124,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 1.3.1
-    created: "2026-12-11T10:25:33.27285224Z"
+    created: "2026-12-11T10:29:18.689354204Z"
     dependencies:
     - name: authorino-operator
       repository: https://kuadrant.io/helm-charts/
@@ -9093,7 +9276,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 1.3.0
-    created: "2026-12-11T10:25:33.270362354Z"
+    created: "2026-12-11T10:29:18.687182881Z"
     dependencies:
     - name: authorino-operator
       repository: https://kuadrant.io/helm-charts/
@@ -9245,7 +9428,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 1.3.0-rc2
-    created: "2026-12-11T10:25:33.268301556Z"
+    created: "2026-12-11T10:29:18.684446241Z"
     dependencies:
     - name: authorino-operator
       repository: https://kuadrant.io/helm-charts/
@@ -9397,7 +9580,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 1.3.0-alpha2
-    created: "2026-12-11T10:25:33.265953936Z"
+    created: "2026-12-11T10:29:18.681696255Z"
     dependencies:
     - name: authorino-operator
       repository: https://kuadrant.io/helm-charts/
@@ -9549,7 +9732,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 1.3.0-alpha1
-    created: "2026-12-11T10:25:33.263578111Z"
+    created: "2026-12-11T10:29:18.679276586Z"
     dependencies:
     - name: authorino-operator
       repository: https://kuadrant.io/helm-charts/
@@ -9701,7 +9884,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 1.2.0
-    created: "2026-12-11T10:25:33.261604685Z"
+    created: "2026-12-11T10:29:18.676583826Z"
     dependencies:
     - name: authorino-operator
       repository: https://kuadrant.io/helm-charts/
@@ -9853,7 +10036,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 1.1.0
-    created: "2026-12-11T10:25:33.259151686Z"
+    created: "2026-12-11T10:29:18.673577897Z"
     dependencies:
     - name: authorino-operator
       repository: https://kuadrant.io/helm-charts/
@@ -10002,7 +10185,7 @@ entries:
       artifacthub.io/operatorCapabilities: Basic Install
     apiVersion: v2
     appVersion: 1.0.2
-    created: "2026-12-11T10:25:33.256637464Z"
+    created: "2026-12-11T10:29:18.671534258Z"
     dependencies:
     - name: authorino-operator
       repository: https://kuadrant.io/helm-charts/
@@ -10151,7 +10334,7 @@ entries:
       artifacthub.io/operatorCapabilities: Basic Install
     apiVersion: v2
     appVersion: 1.0.1
-    created: "2026-12-11T10:25:33.254765981Z"
+    created: "2026-12-11T10:29:18.668704767Z"
     dependencies:
     - name: authorino-operator
       repository: https://kuadrant.io/helm-charts/
@@ -10300,7 +10483,7 @@ entries:
       artifacthub.io/operatorCapabilities: Basic Install
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-11T10:25:33.252437057Z"
+    created: "2026-12-11T10:29:18.666037169Z"
     dependencies:
     - name: authorino-operator
       repository: https://kuadrant.io/helm-charts/
@@ -10449,7 +10632,7 @@ entries:
       artifacthub.io/operatorCapabilities: Basic Install
     apiVersion: v2
     appVersion: 1.0.0-rc8
-    created: "2026-12-11T10:25:33.25006421Z"
+    created: "2026-12-11T10:29:18.664109165Z"
     dependencies:
     - name: authorino-operator
       repository: https://kuadrant.io/helm-charts/
@@ -10597,7 +10780,7 @@ entries:
       artifacthub.io/operator: "true"
       artifacthub.io/operatorCapabilities: Basic Install
     apiVersion: v2
-    created: "2026-12-11T10:25:33.248131655Z"
+    created: "2026-12-11T10:29:18.660967907Z"
     dependencies:
     - name: authorino-operator
       repository: https://kuadrant.io/helm-charts/
@@ -10745,7 +10928,7 @@ entries:
       artifacthub.io/operator: "true"
       artifacthub.io/operatorCapabilities: Basic Install
     apiVersion: v2
-    created: "2026-12-11T10:25:33.245719586Z"
+    created: "2026-12-11T10:29:18.658983237Z"
     dependencies:
     - name: authorino-operator
       repository: https://kuadrant.io/helm-charts/
@@ -10893,7 +11076,7 @@ entries:
       artifacthub.io/operator: "true"
       artifacthub.io/operatorCapabilities: Basic Install
     apiVersion: v2
-    created: "2026-12-11T10:25:33.24318241Z"
+    created: "2026-12-11T10:29:18.656553848Z"
     dependencies:
     - name: authorino-operator
       repository: https://kuadrant.io/helm-charts/
@@ -11041,7 +11224,7 @@ entries:
       artifacthub.io/operator: "true"
       artifacthub.io/operatorCapabilities: Basic Install
     apiVersion: v2
-    created: "2026-12-11T10:25:33.241340151Z"
+    created: "2026-12-11T10:29:18.653538394Z"
     dependencies:
     - name: authorino-operator
       repository: https://kuadrant.io/helm-charts/
@@ -11091,7 +11274,7 @@ entries:
     - https://github.com/Kuadrant/helm-charts/raw/refs/heads/main/charts/kuadrant-operator-1.0.0-rc1.tgz
     version: 1.0.0-rc1
   - apiVersion: v2
-    created: "2026-12-11T10:25:33.234314484Z"
+    created: "2026-12-11T10:29:18.646964873Z"
     dependencies:
     - name: authorino-operator
       repository: https://kuadrant.io/helm-charts/
@@ -11141,7 +11324,7 @@ entries:
     - https://github.com/Kuadrant/helm-charts/raw/refs/heads/main/charts/kuadrant-operator-0.11.0.tgz
     version: 0.11.0
   - apiVersion: v2
-    created: "2026-12-11T10:25:33.238832918Z"
+    created: "2026-12-11T10:29:18.65126779Z"
     dependencies:
     - name: authorino-operator
       repository: https://kuadrant.io/helm-charts/
@@ -11231,7 +11414,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.19.0
-    created: "2026-12-11T10:25:33.342341749Z"
+    created: "2026-12-11T10:29:18.762318949Z"
     description: Kubernetes operator for managing Limitador instances, a rate limiting
       service to protect your APIs.
     digest: dd647f0ae91d886c116923134e7e86bd0ab0824be10ff101f6d3d9848dec3daa
@@ -11298,7 +11481,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.18.5
-    created: "2026-12-11T10:25:33.34206357Z"
+    created: "2026-12-11T10:29:18.761737848Z"
     description: Kubernetes operator for managing Limitador instances, a rate limiting
       service to protect your APIs.
     digest: b0f8e6e07c3c0fc8a9a4adc807c1ccc11d3ccbde2aedbbc59bea6fe345a18758
@@ -11365,7 +11548,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.18.4
-    created: "2026-12-11T10:25:33.341783197Z"
+    created: "2026-12-11T10:29:18.761440947Z"
     description: Kubernetes operator for managing Limitador instances, a rate limiting
       service to protect your APIs.
     digest: a837e4dd8f1d28554fbcd4dbdd103ae2f30da9eda299f2e5b63d09b926c9cc2e
@@ -11432,7 +11615,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.18.3
-    created: "2026-12-11T10:25:33.341501312Z"
+    created: "2026-12-11T10:29:18.7611655Z"
     description: Kubernetes operator for managing Limitador instances, a rate limiting
       service to protect your APIs.
     digest: e238bc3771ef7962659fdf76ea4cad4722dc2e2ffbd9aa8fb29ba094ba499744
@@ -11499,7 +11682,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.18.2
-    created: "2026-12-11T10:25:33.341237073Z"
+    created: "2026-12-11T10:29:18.760899536Z"
     description: Kubernetes operator for managing Limitador instances, a rate limiting
       service to protect your APIs.
     digest: 5ce45cafb66ef36b670d4e27fd42f06d38d5332685c385aa43aebdd1ae4c5e70
@@ -11566,7 +11749,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.18.0
-    created: "2026-12-11T10:25:33.340974537Z"
+    created: "2026-12-11T10:29:18.760632381Z"
     description: Kubernetes operator for managing Limitador instances, a rate limiting
       service to protect your APIs.
     digest: 3e7b96e9513ea9f5c8ecf26cda9e2b0bd745f001791ee28455df55bdc06c4196
@@ -11633,7 +11816,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.18.0-dev01
-    created: "2026-12-11T10:25:33.340709878Z"
+    created: "2026-12-11T10:29:18.760299817Z"
     description: Kubernetes operator for managing Limitador instances, a rate limiting
       service to protect your APIs.
     digest: ea6bf057ce82a731e9eb8cbee19275efdcc25426ee4845c31c70ff9552b8d38a
@@ -11700,7 +11883,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.17.4
-    created: "2026-12-11T10:25:33.340427512Z"
+    created: "2026-12-11T10:29:18.760032321Z"
     description: Kubernetes operator for managing Limitador instances, a rate limiting
       service to protect your APIs.
     digest: 02826c8eeab6f5e343e4c21d7cb42e015a0b5c8a73351710adc12d30a9d06e20
@@ -11767,7 +11950,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.17.3
-    created: "2026-12-11T10:25:33.340149102Z"
+    created: "2026-12-11T10:29:18.759756493Z"
     description: Kubernetes operator for managing Limitador instances, a rate limiting
       service to protect your APIs.
     digest: 35abd3d2e4860971b878df481fa826ebe50cc581ec15fba0e6a877d6920e3417
@@ -11834,7 +12017,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.17.2
-    created: "2026-12-11T10:25:33.339563739Z"
+    created: "2026-12-11T10:29:18.759457639Z"
     description: Kubernetes operator for managing Limitador instances, a rate limiting
       service to protect your APIs.
     digest: d1126de1741f6fa055849065352d3c558f1c9455791b47b0377750f702bc97ce
@@ -11901,7 +12084,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.17.1
-    created: "2026-12-11T10:25:33.339038547Z"
+    created: "2026-12-11T10:29:18.758902903Z"
     description: Kubernetes operator for managing Limitador instances, a rate limiting
       service to protect your APIs.
     digest: be91ceb831b5ebd7d5c02348434360332836606c578298f513a83573b3271b03
@@ -11968,7 +12151,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.17.0
-    created: "2026-12-11T10:25:33.338772646Z"
+    created: "2026-12-11T10:29:18.758294334Z"
     description: Kubernetes operator for managing Limitador instances, a rate limiting
       service to protect your APIs.
     digest: 0816561571e8fb654694c6c629870460206f14fd5377c2eed468688c08b04585
@@ -12035,7 +12218,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.16.0
-    created: "2026-12-11T10:25:33.338475278Z"
+    created: "2026-12-11T10:29:18.757943952Z"
     description: Kubernetes operator for managing Limitador instances, a rate limiting
       service to protect your APIs.
     digest: 56862a2c53642fdaea906f71ce6a3365df50e73fdb6f88f9efb73f36809c830e
@@ -12102,7 +12285,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.15.0
-    created: "2026-12-11T10:25:33.338195065Z"
+    created: "2026-12-11T10:29:18.757595394Z"
     description: Kubernetes operator for managing Limitador instances, a rate limiting
       service to protect your APIs.
     digest: ac73d846c357291260fe017aa5a691424d9fcc42691013ea3fd92d9c42f26b0a
@@ -12169,7 +12352,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.14.0
-    created: "2026-12-11T10:25:33.337902774Z"
+    created: "2026-12-11T10:29:18.757258182Z"
     description: Kubernetes operator for managing Limitador instances, a rate limiting
       service to protect your APIs.
     digest: 807423d065a3061fd41933e9d723260155b30467d82f67008f8084c0ccf97f9e
@@ -12236,7 +12419,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.13.1
-    created: "2026-12-11T10:25:33.337559977Z"
+    created: "2026-12-11T10:29:18.756924536Z"
     description: Kubernetes operator for managing Limitador instances, a rate limiting
       service to protect your APIs.
     digest: a388f460fdc138a6a50f335b70be46c78f9512e8718bb0780377fae70fdf27b3
@@ -12303,7 +12486,7 @@ entries:
         url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
     apiVersion: v2
     appVersion: 0.13.0-alpha1
-    created: "2026-12-11T10:25:33.337224241Z"
+    created: "2026-12-11T10:29:18.75658394Z"
     description: Kubernetes operator for managing Limitador instances, a rate limiting
       service to protect your APIs.
     digest: 8f42c45759e9dfd6db0c311e87429f5db03208387503dc803cf86caffe298f79
@@ -12367,7 +12550,7 @@ entries:
       artifacthub.io/operatorCapabilities: Basic Install
     apiVersion: v2
     appVersion: 0.12.1
-    created: "2026-12-11T10:25:33.336875324Z"
+    created: "2026-12-11T10:29:18.756188861Z"
     description: Kubernetes operator for managing Limitador instances, a rate limiting
       service to protect your APIs.
     digest: c83ff3d53033b091620b6b66aa186294d9f0c3d13614f2925fb7bb029d244269
@@ -12430,7 +12613,7 @@ entries:
       artifacthub.io/operator: "true"
       artifacthub.io/operatorCapabilities: Basic Install
     apiVersion: v2
-    created: "2026-12-11T10:25:33.336506738Z"
+    created: "2026-12-11T10:29:18.75589165Z"
     description: Kubernetes operator for managing Limitador instances, a rate limiting
       service to protect your APIs.
     digest: 0f6504aeaed79000c008262b30be3355d82f6ec114b35b1679379c4e5fae237f
@@ -12459,7 +12642,7 @@ entries:
     - https://github.com/Kuadrant/helm-charts/raw/refs/heads/main/charts/limitador-operator-0.12.0.tgz
     version: 0.12.0
   - apiVersion: v2
-    created: "2026-12-11T10:25:33.336201989Z"
+    created: "2026-12-11T10:29:18.755588991Z"
     description: Kubernetes operator for managing Limitador instances, a rate limiting
       service to protect your APIs.
     digest: 120e68b7b0e48330f1732ed56fabdae15104224f96a756151bfd9b946361f84d
@@ -12488,7 +12671,7 @@ entries:
     - https://github.com/Kuadrant/helm-charts/raw/refs/heads/main/charts/limitador-operator-0.11.0.tgz
     version: 0.11.0
   - apiVersion: v2
-    created: "2026-12-11T10:25:33.335972172Z"
+    created: "2026-12-11T10:29:18.755321445Z"
     description: Kubernetes operator for managing Limitador instances, a rate limiting
       service to protect your APIs.
     digest: fcb4cd10c217e89f9d92b7b1b2b78a642938ada57faeb773552f5213c3c39c7c
@@ -12517,7 +12700,7 @@ entries:
     - https://github.com/Kuadrant/helm-charts/raw/refs/heads/main/charts/limitador-operator-0.10.0-alpha3.tgz
     version: 0.10.0-alpha3
   - apiVersion: v2
-    created: "2026-12-11T10:25:33.335741174Z"
+    created: "2026-12-11T10:29:18.755089984Z"
     description: A Helm chart for Limitador Operator
     digest: 1d909dddc8675fababcc678311fdd6ea0d8a1e96dbf5efee57ac7aa97a3ebd72
     maintainers:
@@ -12532,4 +12715,4 @@ entries:
     urls:
     - https://github.com/Kuadrant/helm-charts/raw/refs/heads/main/charts/limitador-operator-0.10.0-alpha1.tgz
     version: 0.10.0-alpha1
-generated: "2026-12-11T10:25:33.202124752Z"
+generated: "2026-12-11T10:29:18.612735358Z"
