@@ -1,0 +1,103 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+annotations:
+  artifacthub.io/category: security
+  artifacthub.io/crds: |
+    - kind: Authorino
+      version: v1beta1
+      name: operator.authorino.kuadrant.io
+      displayName: Authorino
+      description: API to install, manage and configure Authorino authorization services.
+    - kind: AuthConfig
+      version: v1beta3
+      name: authorino.kuadrant.io
+      displayName: AuthConfig
+      description: Defines the desired protection for a service in a declarative way.
+  artifacthub.io/crdsExamples: |
+    - apiVersion: operator.authorino.kuadrant.io/v1beta1
+      kind: Authorino
+      metadata:
+        name: authorino
+      spec:
+        listener:
+          tls:
+            enabled: false
+        oidcServer:
+          tls:
+            enabled: false
+    - apiVersion: authorino.kuadrant.io/v1beta3
+      kind: AuthConfig
+      metadata:
+        name: my-api-protection
+      spec:
+        hosts:
+          - my-api.io
+        authentication:
+          "api-key-users":
+            apiKey:
+              selector:
+                matchLabels:
+                  group: friends
+            credentials:
+              authorizationHeader:
+                prefix: APIKEY
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: |
+    - name: Kuadrant
+      url: https://kuadrant.io
+    - name: Authorino Github
+      url: https://github.com/Kuadrant/authorino
+    - name: Authorino Operator Github
+      url: https://github.com/Kuadrant/authorino-operator
+  artifacthub.io/operator: "true"
+  artifacthub.io/operatorCapabilities: Basic Install
+  artifacthub.io/signKey: |
+    fingerprint: 8A2150B44E1994E1E91ED9E5E19171BE516B79C7
+    url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
+apiVersion: v2
+appVersion: 0.25.6
+description: Kubernetes operator for managing Authorino instances, a K8s-native AuthN/AuthZ
+  service to protect your APIs.
+home: https://kuadrant.io
+icon: https://raw.githubusercontent.com/Kuadrant/kuadrant.github.io/main/static/img/apple-touch-icon.png
+keywords:
+- - authorino
+- - authn
+- - authz
+- - authorization
+- - authentication
+- - service protection
+- - kubernetes
+- - kuadrant
+kubeVersion: '>=1.19.0-0'
+maintainers:
+- - email: mcassola@redhat.com
+  name: Guilherme Cassolato
+- - email: didier@redhat.com
+  name: Didier Di Cesare
+- - email: eastizle@redhat.com
+  name: Eguzki Astiz Lezaun
+name: authorino-operator
+sources:
+- - https://github.com/Kuadrant/authorino-operator/
+- - https://github.com/Kuadrant/authorino/
+type: application
+version: 0.25.6
+
+...
+files:
+  authorino-operator-0.25.6.tgz: sha256:9f5dd859f4ffcb7e3fa3fecf83424ba1717ebe04608af16b10ee13409f71bea8
+-----BEGIN PGP SIGNATURE-----
+
+wsDcBAEBCgAQBQJrH93gCRDhkXG+UWt5xwAAq7kMAE6mCi9qwfBWA2BGWakW9/2c
+xiDce2c/mvQSZgnM03ihcsJtv/cpm6HUd2+uwLIhwFO08gHkvyo71L7py+5WXIJE
+6BUN62twy23/RFzPx5uFmuV+NqKC4A+5LHED/4DDYORP5UsCbExmAynCSAsT5Bcq
+sxYzBmiddFJpvp7KVaWjm8U50S0i/NWuj1UHIunYVFxPUccnH4tO4zEgrS7+PqSv
+bIuYYe16WAI9dczWsX/M3oq5n02EvYgrUCG5xVgZIa9JckvBXSKQdwwCoT/hhTRS
+rPm+eRO7vhY1qvG3lcjer92LYDvhvRieUMPQhFKhj3stqUiPGsfPX2Wjss3RjVp2
+ASZo5oWITIvQCZD2qy+iWtD/DptMl4RhFPhq4wkd1OK11aXCUgA4gopfYYVU9xOk
+223/P4f0H+JE7pCmcFNZUyBL0j2KDlNYQfnrsQjHAqxWrkmUDoCm5fpWI1iis9CR
+nxshE+IKpKYHRq1QeZW0uAeHl5gSWK8xtoarjJGgJQ==
+=/ni5
+-----END PGP SIGNATURE-----
