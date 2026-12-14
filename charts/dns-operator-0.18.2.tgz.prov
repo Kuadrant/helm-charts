@@ -1,0 +1,104 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+annotations:
+  artifacthub.io/category: networking
+  artifacthub.io/crds: |
+    - kind: DNSRecord
+      version: v1alpha1
+      name: dnsrecords.kuadrant.io
+      displayName: DNSRecord
+      description: DNSRecord is the Schema for the dnsrecords API.
+    - kind: DNSHealthCheckProbe
+      version: v1alpha1
+      name: dnshealthcheckprobes.kuadrant.io
+      displayName: DNSHealthCheckProbe
+      description: DNSHealthCheckProbe is the Schema for the dnshealthcheckprobes API.
+  artifacthub.io/crdsExamples: |
+    - apiVersion: kuadrant.io/v1alpha1
+      kind: DNSRecord
+      metadata:
+        labels:
+          app.kubernetes.io/name: dnsrecord
+          app.kubernetes.io/instance: dnsrecord-sample
+          app.kubernetes.io/part-of: dns-operator
+          app.kubernetes.io/managed-by: kustomize
+          app.kubernetes.io/created-by: dns-operator
+        name: dnsrecord-sample
+      spec:
+            providerRef:
+              name: dns-provider-creds
+            endpoints:
+              - dnsName: dnsrecord-simple.example.com
+                recordTTL: 60
+                recordType: A
+                targets:
+                  - 52.215.108.61
+                  - 52.30.101.221
+    - apiVersion: kuadrant.io/v1alpha1
+      kind: DNSHealthCheckProbe
+      metadata:
+        name: $NAME
+      spec:
+        port: 443
+        hostname: test.com
+        address: 192.168.0.16
+        path: /healthz
+        protocol: HTTPS
+        interval: 60s
+        additionalHeadersRef:
+          name: headers
+        failureThreshold: 5
+        allowInsecureCertificate: True
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: |
+    - name: Kuadrant
+      url: https://kuadrant.io
+    - name: Github
+      url: https://github.com/Kuadrant/dns-operator
+  artifacthub.io/operator: "true"
+  artifacthub.io/operatorCapabilities: Basic Install
+  artifacthub.io/signKey: |
+    fingerprint: 8A2150B44E1994E1E91ED9E5E19171BE516B79C7
+    url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
+apiVersion: v2
+appVersion: 0.18.2
+description: Kubernetes operator responsible for reconciling DNS Record custom resources.
+home: https://kuadrant.io
+icon: https://raw.githubusercontent.com/Kuadrant/kuadrant.github.io/main/static/img/apple-touch-icon.png
+keywords:
+- - dns
+- - kubernetes
+- - kuadrant
+kubeVersion: '>=1.19.0-0'
+maintainers:
+- - email: mnairn@redhat.com
+  name: Michael Nairn
+- - email: cbrookes@redhat.com
+  name: Craig Brookes
+- - email: pbrookes@redhat.com
+  name: Phil Brookes
+- - email: didier@redhat.com
+  name: Didier Di Cesare
+name: dns-operator
+sources:
+- - https://github.com/Kuadrant/dns-operator/
+type: application
+version: 0.18.2
+
+...
+files:
+  dns-operator-0.18.2.tgz: sha256:68eb9361d0943bfe77b5ae9768c1d5e66dcc07ebc0be8d4674ea5d3d131ed995
+-----BEGIN PGP SIGNATURE-----
+
+wsDcBAEBCgAQBQJrH9sUCRDhkXG+UWt5xwAAIXkMAJ/z0EHYMopHTvDqUESZPfXR
+6AdQJKIvQ+tR37MPOF4J66HCMifyzyKqgZzUfaz+pRvaHOOOnOpar1C95wqkX9RF
+Z60GI+S4hYZFIScR3b0xJdytheEzbkCtAHCkyJoJk0R3yEwrK+5Q+zSDPrLRQmAY
+uTinrx1nxUVfsOK4+bzOMBKkn7MVXFsIQ12hS5IHY8OS2+YYXdI+0E8fpFc10yIv
+ezK+f9JmJwlZgLTIA9JUcTrTJsXzueqG6VuB0Kx3gm7y39JSuyY2FTt9i3X1oDoU
+yAyJHqnSaqRYHBl1j3WSDw+SH6A5+2N3mR8SLCuir+VgEA9tsV3brD3uNH09GGuo
+a5AqaspyA8cLOzcJGOoPSn9hNAIXO7KidxnWfTXyAWTgchawruRj/Mk7u7+MBYL9
+c4YfDlxwWHwDDwzR1iKneHegXLI4s4PLaK+lld8q3CoHHqMo4+zOOUi/YDwA+BK9
+1SFgY/taWxZiU9A8q3RjybjqSQrn43Y0xoUsu/CDXQ==
+=WLcf
+-----END PGP SIGNATURE-----
