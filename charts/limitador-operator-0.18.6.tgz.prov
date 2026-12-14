@@ -1,0 +1,83 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+annotations:
+  artifacthub.io/category: security
+  artifacthub.io/crds: |
+    - kind: Limitador
+      version: v1alpha1
+      name: limitadors.limitador.kuadrant.io
+      displayName: Limitador
+      description: Configures an instance of Limitador Service and defines its limits.
+  artifacthub.io/crdsExamples: |
+    - apiVersion: limitador.kuadrant.io/v1alpha1
+      kind: Limitador
+      metadata:
+        name: limitador-sample
+      spec:
+          listener:
+            http:
+              port: 8080
+            grpc:
+              port: 8081
+          limits:
+            - conditions: ["get_toy == 'yes'"]
+              max_value: 2
+              namespace: toystore-app
+              seconds: 30
+              variables: []
+              name: "toy_get_route"
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: |
+    - name: Kuadrant
+      url: https://kuadrant.io
+    - name: Github
+      url: https://github.com/Kuadrant/limitador-operator
+  artifacthub.io/operator: "true"
+  artifacthub.io/operatorCapabilities: Basic Install
+  artifacthub.io/signKey: |
+    fingerprint: 8A2150B44E1994E1E91ED9E5E19171BE516B79C7
+    url: https://kuadrant.io/helm-charts/kuadrant-public-key.asc
+apiVersion: v2
+appVersion: 0.18.6
+description: Kubernetes operator for managing Limitador instances, a rate limiting
+  service to protect your APIs.
+home: https://kuadrant.io
+icon: https://raw.githubusercontent.com/Kuadrant/kuadrant.github.io/main/static/img/apple-touch-icon.png
+keywords:
+- - limitador
+- - rate limiting
+- - service protection
+- - kubernetes
+- - kuadrant
+kubeVersion: '>=1.19.0-0'
+maintainers:
+- - email: asnaps@redhat.com
+  name: Alex Snaps
+- - email: didier@redhat.com
+  name: Didier Di Cesare
+- - email: eastizle@redhat.com
+  name: Eguzki Astiz Lezaun
+name: limitador-operator
+sources:
+- - https://github.com/Kuadrant/limitador-operator/
+- - https://github.com/Kuadrant/limitador/
+type: application
+version: 0.18.6
+
+...
+files:
+  limitador-operator-0.18.6.tgz: sha256:58a9ee830e80610dd4f9b4aa584957679bf6fb0314f1c7d46dc7413c070f1479
+-----BEGIN PGP SIGNATURE-----
+
+wsDcBAEBCgAQBQJrH94ECRDhkXG+UWt5xwAAqW4MAKBZy7UD59ela2+bTQ2PM978
+T5ELv/soVcVyLjduhcmWzpkIHW7m5KQoI+ca5fz2vNkb0jtKcm7T8R44qA/w9oTn
+FHHWaZfikLgkXqwFHvKZxWCdl1N7h8q1wOqmM28CfC8WAp4pN9IlDGNP3ODE9qFp
+ARiIlyY8C5nR1YI6+c2z7AS12js7Hu+EOprrjXjPq4XPZKrw5oVnmNEbRUe4Pyyz
+4sMlwgBPwnzc5i8SH/aE5yFwjRQ8S/GUg0KrUtX+sZoeC/SXpQr95oPfDSVxOzXE
+o6FvaZ53q8dAjAzHkM2pdrZczBTFK9LHciD4CTaWi1HpTVC/js6itpROJTkadyjt
+zBTRc204sVPobO3i/SNmQ6PRSRZ1PjoqCczpEzUSb8y3gjql8Pg/qharYdHeb04P
+2PQg70McbrQUZ5uh+FBDrgrU0842Mm28WT1hee+hiQgY5C699+9o8YbdMnQU2G5V
+X6dJ5Z6eQM4ILjgMIHIenVDXShiCxTF+VHNDCW8fjg==
+=sh4c
+-----END PGP SIGNATURE-----
